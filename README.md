@@ -1,0 +1,1 @@
+# 23423019_Andre-Naufaldi_Visi-Komputer
